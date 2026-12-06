@@ -7,3 +7,4 @@ applying) in this project. Each note is self-contained.
 - [Glossary](glossary.md) — terms used across the documentation
 - [dbt tests](dbt-tests.md) — generic, singular and unit tests and where to put them
 - [Data retention](data-retention.md) — how long each layer keeps data
+- [Kafka partition keys](kafka-partition-keys.md) — choosing the message key decides ordering and load balance
