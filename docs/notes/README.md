@@ -10,3 +10,4 @@ applying) in this project. Each note is self-contained.
 - [Kafka partition keys](kafka-partition-keys.md) — choosing the message key decides ordering and load balance
 - [Data quality dimensions](data-quality-dimensions.md) — what to test and how
 - [Late-arriving data](late-arriving-data.md) — event time, watermarks and corrections
+- [Null handling](null-handling.md) — the traps of missing values in SQL
