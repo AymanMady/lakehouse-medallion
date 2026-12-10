@@ -18,3 +18,4 @@ applying) in this project. Each note is self-contained.
 - [SQL style guide](sql-style-guide.md) — conventions for readable queries
 - [Time zones](timezones.md) — storing and converting timestamps correctly
 - [Testing data pipelines](testing-data-pipelines.md) — unit, integration and data tests
+- [Star schema vs one big table](star-schema-vs-obt.md) — choosing a model for analytics
