@@ -20,3 +20,4 @@ applying) in this project. Each note is self-contained.
 - [Testing data pipelines](testing-data-pipelines.md) — unit, integration and data tests
 - [Star schema vs one big table](star-schema-vs-obt.md) — choosing a model for analytics
 - [Logging in pipelines](logging-in-pipelines.md) — logs that help at 3 a.m.
+- [Pinning dependencies](pinning-dependencies.md) — reproducible environments for pipelines
