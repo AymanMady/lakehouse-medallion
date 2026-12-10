@@ -13,3 +13,4 @@ applying) in this project. Each note is self-contained.
 - [Null handling](null-handling.md) — the traps of missing values in SQL
 - [Delivery semantics](delivery-semantics.md) — at-most-once, at-least-once and exactly-once
 - [Retries and backoff](retries-and-backoff.md) — recovering from transient failures
+- [Spark join strategies](spark-join-strategies.md) — broadcast, sort-merge and shuffle hash joins
