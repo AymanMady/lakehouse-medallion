@@ -16,3 +16,4 @@ applying) in this project. Each note is self-contained.
 - [Spark join strategies](spark-join-strategies.md) — broadcast, sort-merge and shuffle hash joins
 - [Deduplication](deduplication.md) — removing duplicates deterministically
 - [SQL style guide](sql-style-guide.md) — conventions for readable queries
+- [Time zones](timezones.md) — storing and converting timestamps correctly
