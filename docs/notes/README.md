@@ -15,3 +15,4 @@ applying) in this project. Each note is self-contained.
 - [Retries and backoff](retries-and-backoff.md) — recovering from transient failures
 - [Spark join strategies](spark-join-strategies.md) — broadcast, sort-merge and shuffle hash joins
 - [Deduplication](deduplication.md) — removing duplicates deterministically
+- [SQL style guide](sql-style-guide.md) — conventions for readable queries
