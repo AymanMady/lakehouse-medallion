@@ -23,3 +23,4 @@ applying) in this project. Each note is self-contained.
 - [Pinning dependencies](pinning-dependencies.md) — reproducible environments for pipelines
 - [Development datasets](development-datasets.md) — realistic data for local work without production data
 - [Backpressure](backpressure.md) — what happens when consumers cannot keep up
+- [The small files problem](small-files.md) — why thousands of tiny files slow everything down
