@@ -22,3 +22,4 @@ applying) in this project. Each note is self-contained.
 - [Logging in pipelines](logging-in-pipelines.md) — logs that help at 3 a.m.
 - [Pinning dependencies](pinning-dependencies.md) — reproducible environments for pipelines
 - [Development datasets](development-datasets.md) — realistic data for local work without production data
+- [Backpressure](backpressure.md) — what happens when consumers cannot keep up
