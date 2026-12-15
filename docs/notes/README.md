@@ -24,3 +24,4 @@ applying) in this project. Each note is self-contained.
 - [Development datasets](development-datasets.md) — realistic data for local work without production data
 - [Backpressure](backpressure.md) — what happens when consumers cannot keep up
 - [The small files problem](small-files.md) — why thousands of tiny files slow everything down
+- [dbt model layering](dbt-model-layers.md) — staging, intermediate and marts and what belongs in each
