@@ -27,3 +27,4 @@ applying) in this project. Each note is self-contained.
 - [dbt model layering](dbt-model-layers.md) — staging, intermediate and marts and what belongs in each
 - [Naming conventions](naming-conventions.md) — tables, columns and files
 - [Passing data between Airflow tasks](airflow-task-data.md) — XCom carries references, storage carries data
+- [Backfills](backfills.md) — how to reprocess a historical date range safely
