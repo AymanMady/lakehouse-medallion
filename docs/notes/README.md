@@ -25,3 +25,4 @@ applying) in this project. Each note is self-contained.
 - [Backpressure](backpressure.md) — what happens when consumers cannot keep up
 - [The small files problem](small-files.md) — why thousands of tiny files slow everything down
 - [dbt model layering](dbt-model-layers.md) — staging, intermediate and marts and what belongs in each
+- [Naming conventions](naming-conventions.md) — tables, columns and files
